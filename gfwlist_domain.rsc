@@ -409,6 +409,7 @@ add regexp="(\\.|^)bigjapanesesex\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)bignews\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)bigone\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)bild\\.de\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)bilibili\\.tv\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)bilinovel\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)biliworld\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)binance\\.com\$" type=FWD forward-to=$gfwdns
@@ -2438,7 +2439,6 @@ add regexp="(\\.|^)matters\\.news\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)matters\\.town\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)matthewdgreen\\.wordpress\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mattwilcox\\.net\$" type=FWD forward-to=$gfwdns
-add regexp="(\\.|^)maven\\.neoforged\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mcadforums\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mcaf\\.ee\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mceindex\\.com\$" type=FWD forward-to=$gfwdns
@@ -2647,6 +2647,7 @@ add regexp="(\\.|^)ned\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)nekoslovakia\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)neo-miracle\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)neodb\\.social\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)neoforged\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)neowin\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)nephobox\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)netalert\\.me\$" type=FWD forward-to=$gfwdns

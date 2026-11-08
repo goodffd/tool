@@ -1574,7 +1574,10 @@ add address=139.178.128.0/17 list=US
 add address=139.180.128.0/18 list=US
 add address=139.180.192.0/19 list=US
 add address=140.150.128.0/18 list=US
+add address=140.184.8.0/21 list=US
 add address=140.184.16.0/21 list=US
+add address=140.184.28.0/22 list=US
+add address=140.184.96.0/19 list=US
 add address=140.209.128.0/18 list=US
 add address=140.225.32.0/21 list=US
 add address=140.225.40.0/21 list=US
@@ -3266,7 +3269,6 @@ add address=213.72.0.0/17 list=US
 add address=213.72.128.0/17 list=US
 add address=213.108.246.0/23 list=US
 add address=213.109.76.0/23 list=US
-add address=213.109.104.0/22 list=US
 add address=213.109.157.0/24 list=US
 add address=213.109.188.0/22 list=US
 add address=213.130.88.0/22 list=US
