@@ -49,6 +49,7 @@ add regexp="(\\.|^)500px\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)51\\.ca\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)51jav\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)51luoben\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)51papaya\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)5278\\.cc\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)611study\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)611study\\.icu\$" type=FWD forward-to=$gfwdns
