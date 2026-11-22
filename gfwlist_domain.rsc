@@ -827,6 +827,8 @@ add regexp="(\\.|^)clyp\\.it\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cmcn\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cmegroup\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cmi\\.org\\.tw\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)cmmedia\\.com\\.tw\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)cmoney\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cms\\.gov\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cmule\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cmx\\.im\$" type=FWD forward-to=$gfwdns
@@ -841,6 +843,7 @@ add regexp="(\\.|^)cnbeta\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cnd\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cnnews\\.chosun\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cnpolitics\\.org\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)cnyes\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)co\\.ng\\.mil\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)coat\\.co\\.jp\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cobinhood\\.com\$" type=FWD forward-to=$gfwdns
@@ -1083,6 +1086,7 @@ add regexp="(\\.|^)dt18\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)dtiblog\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)dtic\\.mil\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)dubox\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)duck\\.ai\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)duck\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)duckduckgo\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)duckmylife\\.com\$" type=FWD forward-to=$gfwdns
@@ -1108,6 +1112,7 @@ add regexp="(\\.|^)e-classical\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)e-gold\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)e-hentai\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)e-hentaidb\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)e-info\\.org\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)e-zone\\.com\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)e123\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)e621\\.net\$" type=FWD forward-to=$gfwdns
@@ -1432,9 +1437,9 @@ add regexp="(\\.|^)gab\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)gabocorp\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)gagaoolala\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)galenwu\\.com\$" type=FWD forward-to=$gfwdns
-add regexp="(\\.|^)game735\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)gamer\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)gamez\\.com\\.tw\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)gamma\\.app\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)ganjing\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)ganjingworld\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)gaoming\\.net\$" type=FWD forward-to=$gfwdns
@@ -1807,6 +1812,7 @@ add regexp="(\\.|^)greatfire\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)greatfire\\.us7\\.list-manage\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)greatfirevpn\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)greatfirewallofchina\\.org\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)greenbean\\.media\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)greenpeace\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)greenvpn\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)grindr\\.com\$" type=FWD forward-to=$gfwdns
@@ -1906,13 +1912,16 @@ add regexp="(\\.|^)hka8964\\.wordpress\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkanews\\.wordpress\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkbookcity\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkchronicles\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)hkcitycreation\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkcnews\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkcoc\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkcoc\\.weather\\.com\\.hk\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)hkcourtnews\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkdc\\.us\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkej\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hket\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkfaa\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)hkfeature\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkgalden\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkgolden\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)hkgpao\\.com\$" type=FWD forward-to=$gfwdns
@@ -2322,6 +2331,7 @@ add regexp="(\\.|^)library-access\\.sk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)library\\.usc\\.cuhk\\.edu\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)libredd\\.it\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)lifemiles\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)lifesitenews\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)lighten\\.org\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)lighti\\.me\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)lightnovel\\.cn\$" type=FWD forward-to=$gfwdns
@@ -2330,6 +2340,7 @@ add regexp="(\\.|^)lih\\.kg\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)lihkg\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)like\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)lilaoshibushinilaoshi\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)limedia\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)line-apps\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)line-scdn\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)line\\.me\$" type=FWD forward-to=$gfwdns
@@ -2425,6 +2436,7 @@ add regexp="(\\.|^)marxist\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)marxists\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mas\\.to\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mash\\.to\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)master-insight\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mastodon\\.cloud\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mastodon\\.host\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mastodon\\.online\$" type=FWD forward-to=$gfwdns
@@ -2440,6 +2452,7 @@ add regexp="(\\.|^)matters\\.news\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)matters\\.town\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)matthewdgreen\\.wordpress\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mattwilcox\\.net\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)mc\\.yandex\\.ru\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mcadforums\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mcaf\\.ee\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mceindex\\.com\$" type=FWD forward-to=$gfwdns
@@ -2561,6 +2574,7 @@ add regexp="(\\.|^)momoshop\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mondex\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)money-link\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)moneydj\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)moneynet\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)monica\\.im\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)monitorchina\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)monocloud\\.me\$" type=FWD forward-to=$gfwdns
@@ -2600,6 +2614,7 @@ add regexp="(\\.|^)muzi\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)muzi\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)muzu\\.tv\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)mvg\\.jp\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)my-formosa\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)my-private-network\\.co\\.uk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)my\\.pcloud\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)myaudiocast\\.com\$" type=FWD forward-to=$gfwdns
@@ -2683,6 +2698,7 @@ add regexp="(\\.|^)newtalk\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)newthuhole\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)newyorker\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)nexon\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)nextapple\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)nextdigital\\.com\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)nexton-net\\.jp\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)nexttv\\.com\\.tw\$" type=FWD forward-to=$gfwdns
@@ -2878,6 +2894,7 @@ add regexp="(\\.|^)parse\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)parsevideo\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)partnerstack\\.xyz\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)passion\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)passiontimes\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)paste\\.ee\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pastie\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)patreon\\.com\$" type=FWD forward-to=$gfwdns
@@ -3057,6 +3074,7 @@ add regexp="(\\.|^)ptwxz\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pubu\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)puffinbrowser\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pullfolio\\.co\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)pulsehknews\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pure18\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pureconcepts\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pureinsight\\.org\$" type=FWD forward-to=$gfwdns
@@ -3284,6 +3302,7 @@ add regexp="(\\.|^)shadowsocks\\.be\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)shadowsocks\\.com\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)shadowsocks\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)shahit\\.biz\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)shanghainationalparty\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)share-videos\\.se\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)share\\.america\\.gov\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)sharecool\\.org\$" type=FWD forward-to=$gfwdns
@@ -3323,6 +3342,7 @@ add regexp="(\\.|^)sinchew\\.com\\.my\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)sing-box\\.sagernet\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)singaporepools\\.com\\.sg\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)singlelogin\\.se\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)singpao\\.com\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)singtao\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)singtaousa\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)sinoants\\.com\$" type=FWD forward-to=$gfwdns
@@ -3389,6 +3409,7 @@ add regexp="(\\.|^)sosreader\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)sotwe\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)soubory\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)soulcaliburhentai\\.net\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)soulogic\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)soundcloud\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)soundofhope\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)soundon\\.fm\$" type=FWD forward-to=$gfwdns
@@ -3530,6 +3551,7 @@ add regexp="(\\.|^)taiwanhot\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)taiwanjustice\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)taiwanncf\\.org\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)taiwannews\\.com\\.tw\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)taiwantoday\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)taiwantt\\.org\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)talkatone\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)talkboxapp\\.com\$" type=FWD forward-to=$gfwdns
@@ -3594,6 +3616,7 @@ add regexp="(\\.|^)thebodyshop-usa\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thecenter\\.mit\\.edu\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thechasernews\\.co\\.uk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thechinacollection\\.org\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)thecollectivehk\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theconversation\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thedalailamamovie\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thediplomat\\.com\$" type=FWD forward-to=$gfwdns
@@ -3609,18 +3632,22 @@ add regexp="(\\.|^)thehun\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theinitium\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theintercept\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thenewslens\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)theonlinecitizen\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thepiratebay\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theporndude\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theportalwiki\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theprint\\.in\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thesaturdaypaper\\.com\\.au\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)thestandard\\.com\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thestandnews\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)thestar\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thetatoken\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thetibetpost\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thetvdb\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theweek\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thewgo\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thewirechina\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)thewitnesshk\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)theync\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thinkchina\\.sg\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)thinkgeek\\.com\$" type=FWD forward-to=$gfwdns
@@ -4193,6 +4220,7 @@ add regexp="(\\.|^)wo3ttt\\.wordpress\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)woeser\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)wokar\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)wolfax\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)womany\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)wombo\\.ai\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)woolyss\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)woopie\\.jp\$" type=FWD forward-to=$gfwdns
