@@ -136,6 +136,7 @@ add regexp="(\\.|^)agoogleaday\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)agro\\.hk\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)ai\\.dev\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)ai\\.studio\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)aicu\\.cc\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)aidc\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)aihub\\.top\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)aiosearch\\.com\$" type=FWD forward-to=$gfwdns
@@ -962,6 +963,7 @@ add regexp="(\\.|^)dalianmeng\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)daliulian\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)danbooru\\.donmai\\.us\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)danke4china\\.net\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)danmakus\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)darmau\\.co\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)darpa\\.mil\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)darrenliuwei\\.com\$" type=FWD forward-to=$gfwdns
@@ -3420,6 +3422,7 @@ add regexp="(\\.|^)southmongolia\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)southnews\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)southpark\\.cc\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)sowers\\.org\\.hk\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)spacedesk\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)spaceforce\\.mil\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)spaces\\.hightail\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)spacex\\.com\$" type=FWD forward-to=$gfwdns
