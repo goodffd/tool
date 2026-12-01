@@ -110,6 +110,7 @@ add address=2400:e680::/32 list=CN
 add address=2400:ee00::/32 list=CN
 add address=2400:f6e0::/32 list=CN
 add address=2400:f720::/32 list=CN
+add address=2400:fe00::/32 list=CN
 add address=2401:800::/32 list=CN
 add address=2401:1160::/32 list=CN
 add address=2401:1200::/48 list=CN
@@ -548,10 +549,11 @@ add address=2406:840:410::/47 list=CN
 add address=2406:840:420::/48 list=CN
 add address=2406:840:480::/48 list=CN
 add address=2406:840:540::/48 list=CN
-add address=2406:840:680::/48 list=CN
+add address=2406:840:680::/47 list=CN
 add address=2406:840:6c1::/48 list=CN
 add address=2406:840:710::/48 list=CN
 add address=2406:840:800::/46 list=CN
+add address=2406:840:806::/48 list=CN
 add address=2406:840:841::/48 list=CN
 add address=2406:840:842::/48 list=CN
 add address=2406:840:860::/48 list=CN
@@ -702,6 +704,7 @@ add address=2406:840:fef8::/46 list=CN
 add address=2406:840:fefc::/47 list=CN
 add address=2406:840:fefe::/48 list=CN
 add address=2406:840:ff00::/43 list=CN
+add address=2406:840:ff80::/43 list=CN
 add address=2406:1080::/48 list=CN
 add address=2406:1e40:f012::/47 list=CN
 add address=2406:2700::/32 list=CN
@@ -1517,6 +1520,7 @@ add address=2a0a:d681:e000::/40 list=CN
 add address=2a0a:d682:d000::/36 list=CN
 add address=2a0a:d682:f000::/36 list=CN
 add address=2a0a:d685:1e0::/48 list=CN
+add address=2a0a:d685:1fd::/48 list=CN
 add address=2a0a:d685:1ff::/48 list=CN
 add address=2a0a:d685:300::/40 list=CN
 add address=2a0a:d687:f001::/48 list=CN
@@ -1576,7 +1580,7 @@ add address=2a0f:1cc5:10::/46 list=CN
 add address=2a0f:1cc5:130::/44 list=CN
 add address=2a0f:1cc5:140::/44 list=CN
 add address=2a0f:1cc5:170::/44 list=CN
-add address=2a0f:1cc5:321::/48 list=CN
+add address=2a0f:1cc5:300::/40 list=CN
 add address=2a0f:1cc5:601::/48 list=CN
 add address=2a0f:1cc5:603::/48 list=CN
 add address=2a0f:1cc5:620::/48 list=CN
@@ -1585,9 +1589,10 @@ add address=2a0f:1cc5:661::/48 list=CN
 add address=2a0f:1cc5:6a0::/48 list=CN
 add address=2a0f:1cc5:6c0::/42 list=CN
 add address=2a0f:1cc5:d00::/48 list=CN
-add address=2a0f:1cc5:f00::/48 list=CN
-add address=2a0f:1cc5:f02::/47 list=CN
-add address=2a0f:1cc5:f04::/46 list=CN
+add address=2a0f:1cc5:f00::/47 list=CN
+add address=2a0f:1cc5:f02::/48 list=CN
+add address=2a0f:1cc5:f04::/47 list=CN
+add address=2a0f:1cc5:f07::/48 list=CN
 add address=2a0f:1cc5:f08::/47 list=CN
 add address=2a0f:1cc5:f10::/48 list=CN
 add address=2a0f:1cc5:f12::/47 list=CN
@@ -1656,6 +1661,7 @@ add address=2a0f:6284:4c80::/43 list=CN
 add address=2a0f:6284:4ca0::/44 list=CN
 add address=2a0f:6284:4cc0::/43 list=CN
 add address=2a0f:7304::/30 list=CN
+add address=2a0f:85c1:bfe::/48 list=CN
 add address=2a0f:9400:6110::/48 list=CN
 add address=2a0f:a704::/30 list=CN
 add address=2a10:ccc0:cc1::/48 list=CN
@@ -1679,8 +1685,7 @@ add address=2a13:a5c3:f000::/40 list=CN
 add address=2a13:a5c3:ff50::/44 list=CN
 add address=2a13:a5c5::/48 list=CN
 add address=2a13:aac4:f000::/44 list=CN
-add address=2a13:b487:1200::/44 list=CN
-add address=2a13:b487:1220::/43 list=CN
+add address=2a13:b487:1200::/42 list=CN
 add address=2a13:e5c0:ee02::/48 list=CN
 add address=2a14:5f04::/30 list=CN
 add address=2a14:67c1:b500::/40 list=CN
@@ -1703,6 +1708,7 @@ add address=2a14:7580:fff3::/48 list=CN
 add address=2a14:7581:3810::/48 list=CN
 add address=2a14:7583:e900::/48 list=CN
 add address=2a14:7583:efe7::/48 list=CN
+add address=2a14:7583:f411::/48 list=CN
 add address=2a14:7583:f4f0::/48 list=CN
 add address=2a14:7583:f4f4::/48 list=CN
 add address=2a14:7583:f701::/48 list=CN
