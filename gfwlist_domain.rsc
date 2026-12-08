@@ -3088,6 +3088,7 @@ add regexp="(\\.|^)putty\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)pximg\\.net\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)python\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)qbittorrent\\.org\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)qgcmz\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)qgirl\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)qi-gong\\.me\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)qianbai\\.tw\$" type=FWD forward-to=$gfwdns
@@ -4095,6 +4096,7 @@ add regexp="(\\.|^)vultryhw\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)w-pool\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)w3s\\.link\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)waffle1999\\.com\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)waifulabs\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)wainao\\.me\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)walletconnect\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)walletconnect\\.org\$" type=FWD forward-to=$gfwdns
@@ -4331,6 +4333,7 @@ add regexp="(\\.|^)xn--ngstr-lra8j\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)xn--noss43i\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)xn--oiq\\.cc\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)xn--p8j9a0d9c9a\\.xn--q9jyb4c\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)xn--tiq30f9x7a5ym3tz\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)xn--u2u927b\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)xn--vuqv2cf7wzyig79c\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)xnpool\\.com\$" type=FWD forward-to=$gfwdns
