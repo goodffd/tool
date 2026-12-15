@@ -611,6 +611,7 @@ add regexp="(\\.|^)business\\.page\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)businessinsider\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)businesstoday\\.com\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)busu\\.org\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)buygpt\\.pro\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)buzzorange\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)buzzsprout\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)bvpn\\.com\$" type=FWD forward-to=$gfwdns
@@ -853,6 +854,7 @@ add regexp="(\\.|^)codeshare\\.io\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)codeskulptor\\.org\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)cofacts\\.tw\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)coffeemanga\\.to\$" type=FWD forward-to=$gfwdns
+add regexp="(\\.|^)cohere\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)coinbase\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)coinbene\\.com\$" type=FWD forward-to=$gfwdns
 add regexp="(\\.|^)coinex\\.com\$" type=FWD forward-to=$gfwdns
